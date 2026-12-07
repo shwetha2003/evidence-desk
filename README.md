@@ -2,6 +2,10 @@
 
 Evidence Desk is a support playbook assistant that answers questions with verifiable quotes. It indexes a fictional e-commerce company's policies, retrieves relevant passages, and returns source excerpts with file names and line numbers. The interface exposes what the retriever found, even when the answer stage abstains.
 
+## Live demo
+
+[Open Evidence Desk on GitHub Pages](https://shwetha2003.github.io/evidence-desk/). The GitHub Pages version runs BM25, hybrid retrieval, and quote selection in the browser using the bundled demo policies. Use the Python version below for your own document folder or the optional local Ollama integration.
+
 ## Run the demo
 
 Install Python 3.10 or newer. No packages, API key, or model download are needed for the default demo.
@@ -76,4 +80,4 @@ The API accepts `POST /api/ask` with JSON such as `{"question":"When do reset li
 
 ## Publish the source on GitHub
 
-Extract the ZIP, open the `evidence-desk` folder, and add its contents to a new GitHub repository. Include the hidden `.github` folder and `.gitignore`. GitHub Actions runs the test suite and prints the benchmark on push and pull requests. For a live hosted demo, use a Python-capable host. GitHub Pages can serve static files, while this interface calls a Python API.
+Extract the ZIP, open the `evidence-desk` folder, and add its contents to a new GitHub repository. Include the hidden `.github` folder and `.gitignore`. GitHub Actions runs the test suite and prints the benchmark on push and pull requests. GitHub Pages serves the standalone browser demo from `docs/`.
