@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Evidence Desk</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><span>Evidence Desk</span><span id="mode">Support playbook</span></header>
+  <main>
+    <section aria-labelledby="intro">
+      <h1 id="intro">Ask the support playbook.</h1>
+      <p class="intro">Search a fictional store’s policies and inspect the exact lines behind each answer.</p>
+      <form id="ask">
+        <label for="question">Your question</label>
+        <textarea id="question" maxlength="500" rows="2" required placeholder="How long does express shipping take?"></textarea>
+        <div class="controls">
+          <label for="strategy">Retriever</label>
+          <select id="strategy"><option value="hybrid">Hybrid</option><option value="bm25">BM25</option></select>
+          <button id="submit" type="submit">Find evidence</button>
+        </div>
+      </form>
+      <div class="examples" aria-label="Example questions">
+        <button type="button">When do password reset links expire?</button>
+        <button type="button">How long does expres shiping take?</button>
+        <button type="button">Do you accept cryptocurrency?</button>
+      </div>
+    </section>
+    <p id="status" role="status"></p>
+    <div id="results" class="results" hidden>
+      <section class="panel">
+        <h2>Answer evidence</h2>
+        <div id="evidence"></div>
+      </section>
+      <section class="panel">
+        <h2>Retrieved passages</h2>
+        <div id="passages"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

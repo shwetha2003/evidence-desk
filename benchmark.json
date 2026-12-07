@@ -1,0 +1,20 @@
+[
+  {"question":"How long does express shipping take?", "source":"orders:3", "phrase":"2 business days"},
+  {"question":"What is the order cancellation window?", "source":"orders:5", "phrase":"60 minutes"},
+  {"question":"How long before opening a missing package claim?", "source":"orders:7", "phrase":"24 hours"},
+  {"question":"How many days do I have to return unopened items?", "source":"returns:3", "phrase":"30 calendar days"},
+  {"question":"When are refunds issued after the warehouse receives the return?", "source":"returns:5", "phrase":"5 business days"},
+  {"question":"Can gifts be exchanged for store credit?", "source":"returns:7", "phrase":"store credit"},
+  {"question":"When do password reset links expire?", "source":"accounts:3", "phrase":"20 minutes"},
+  {"question":"Where can I change my account email?", "source":"accounts:5", "phrase":"Profile Settings"},
+  {"question":"How do I export my order history as CSV?", "source":"accounts:7", "phrase":"Privacy Settings"},
+  {"question":"Where do I pause a subscription?", "source":"billing:3", "phrase":"Billing page"},
+  {"question":"What do I do about duplicate charges?", "source":"billing:5", "phrase":"billing team"},
+  {"question":"Where can business buyers download a tax invoice?", "source":"billing:7", "phrase":"Purchase History"},
+  {"question":"How long does expres shiping take?", "source":"orders:3", "phrase":"2 business days"},
+  {"question":"Where can I downlod invoices?", "source":"billing:7", "phrase":"Purchase History"},
+  {"question":"Does the company have a loyalty points program?", "source":null},
+  {"question":"Do you accept cryptocurrency?", "source":null},
+  {"question":"What is the price of a subscription?", "source":null},
+  {"question":"Where are the physical retail stores?", "source":null}
+]
